@@ -1,0 +1,4 @@
+frutas=["manzana", "banana","cereza"]
+frutas.remove("banana")
+frutas.insert(1,"pera")
+print(frutas)
